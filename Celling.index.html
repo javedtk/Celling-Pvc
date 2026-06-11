@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Shri False Ceiling & PVC Panels | Professional Installation | Kolhui Bazar</title>
+    <!-- Font Awesome 6 (Free Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fafef7;
+            color: #1e2a2e;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        /* Container Utility */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Buttons - Light Green Theme */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #2e7d32, #1b5e20);
+            color: white;
+            padding: 12px 28px;
+            font-weight: 600;
+            border-radius: 40px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+        .btn i {
+            margin-right: 8px;
+        }
+        .btn:hover {
+            background: linear-gradient(135deg, #1b5e20, #0d3b0f);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #2e7d32;
+            color: #2e7d32;
+            box-shadow: none;
+        }
+        .btn-outline:hover {
+            background: #2e7d32;
+            color: white;
+        }
+
+        /* Header / Navbar */
+        header {
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #2e7d32, #558b2f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .logo span {
+            color: #1b5e20;
+            font-weight: 600;
+        }
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #2c3e2e;
+            transition: 0.2s;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #2e7d32;
+            font-weight: 600;
+        }
+        .menu-icon {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: #2e7d32;
+        }
+
+        /* Hero Section - Light Green Theme */
+        .hero {
+            background: linear-gradient(135deg, #f1f8e9 0%, #e8f5e9 100%);
+            padding: 80px 0 70px;
+        }
+        .hero-grid {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .hero-content {
+            flex: 1;
+        }
+        .hero-badge {
+            background: #2e7d3220;
+            color: #1b5e20;
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+        }
+        .hero-content h1 {
+            font-size: 3rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #1a3a1a;
+        }
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #4a5e4a;
+            margin-bottom: 30px;
+        }
+        .hero-stats {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .stat {
+            text-align: left;
+        }
+        .stat h3 {
+            font-size: 1.7rem;
+            color: #2e7d32;
+        }
+        .hero-img {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-img img {
+            max-width: 100%;
+            border-radius: 30px;
+            box-shadow: 0 20px 30px -10px rgba(0,0,0,0.1);
+        }
+        .placeholder-icon {
+            background: #ffffffcc;
+            backdrop-filter: blur(4px);
+            padding: 20px;
+            border-radius: 60px;
+            display: inline-block;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+            background: white;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.3rem;
+            margin-bottom: 15px;
+            color: #1a3a1a;
+        }
+        .section-sub {
+            text-align: center;
+            color: #5d6e5d;
+            max-width: 650px;
+            margin: 0 auto 50px auto;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+        .service-card {
+            background: #f9fbf7;
+            border-radius: 28px;
+            padding: 32px 24px;
+            text-align: center;
+            transition: 0.25s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+            border: 1px solid #e8f5e9;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 30px -12px rgba(46,125,50,0.15);
+            border-color: #81c784;
+        }
+        .service-icon {
+            font-size: 3rem;
+            color: #2e7d32;
+            margin-bottom: 20px;
+        }
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #1b5e20;
+        }
+        .service-card p {
+            color: #4a5e4a;
+        }
+
+        /* Gallery / Projects */
+        .gallery {
+            background: #f5faf0;
+            padding: 80px 0;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            transition: 0.2s;
+            text-align: center;
+        }
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 12px 25px rgba(46,125,50,0.15);
+        }
+        .gallery-item .img-place {
+            background: #e8f5e9;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: #2e7d32;
+        }
+        .gallery-item p {
+            padding: 15px;
+            font-weight: 500;
+            color: #1a3a1a;
+        }
+
+        /* Why Choose Us */
+        .why-us {
+            padding: 80px 0;
+            background: #ffffff;
+        }
+        .features-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: space-between;
+        }
+        .feature {
+            flex: 1;
+            min-width: 200px;
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+        }
+        .feature i {
+            font-size: 2.5rem;
+            color: #2e7d32;
+        }
+        .feature h3 {
+            color: #1b5e20;
+        }
+
+        /* Contact Section - Light Green */
+        .contact {
+            background: linear-gradient(120deg, #1b3b1a, #1a3a1a);
+            color: white;
+            padding: 70px 0;
+        }
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+        .contact-info {
+            flex: 1;
+        }
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 25px 0;
+        }
+        .contact-detail i {
+            font-size: 1.6rem;
+            width: 40px;
+            color: #a5d6a7;
+        }
+        .contact-form {
+            flex: 1;
+            background: #ffffff15;
+            backdrop-filter: blur(4px);
+            padding: 30px;
+            border-radius: 32px;
+        }
+        .contact-form input, .contact-form textarea, .contact-form select {
+            width: 100%;
+            padding: 14px 18px;
+            margin: 12px 0;
+            border-radius: 50px;
+            border: none;
+            font-family: inherit;
+            background: white;
+        }
+        .contact-form textarea {
+            border-radius: 28px;
+            resize: vertical;
+        }
+        .contact-form select {
+            border-radius: 50px;
+        }
+        .contact-form button {
+            width: 100%;
+            margin-top: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0d2b0d;
+            color: #c8e6c9;
+            padding: 35px 0;
+            text-align: center;
+        }
+        .social-icons a {
+            color: white;
+            margin: 0 12px;
+            font-size: 1.4rem;
+            transition: 0.2s;
+        }
+        .social-icons a:hover {
+            color: #81c784;
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            padding: 14px 22px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            z-index: 99;
+            transition: 0.3s;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.05);
+            background-color: #128c7e;
+        }
+
+        /* responsive */
+        @media (max-width: 850px) {
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+                padding: 20px 0;
+            }
+            .nav-links.show {
+                display: flex;
+            }
+            .menu-icon {
+                display: block;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            .hero-stats {
+                flex-wrap: wrap;
+            }
+            .whatsapp-float {
+                padding: 10px 16px;
+                font-size: 0.9rem;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">Master <span>Ceiling Design</span></div>
+            <div class="menu-icon" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge"><i class="fas fa-hard-hat"></i> 10+ Years Expertise</div>
+                <h1>Premium False Ceiling & <span style="color:#2e7d32;">PVC Panel</span> Installation</h1>
+                <p>Modern designs, waterproof PVC panels, gypsum false ceiling, POP work & complete interior solutions. Hassle-free installation with 3 year warranty.</p>
+                <a href="#contact" class="btn"><i class="fas fa-calendar-check"></i> Get Free Quote</a>
+                <div class="hero-stats">
+                    <div class="stat"><h3>450+</h3><p>Projects Done</p></div>
+                    <div class="stat"><h3>120+</h3><p>Happy Clients</p></div>
+                    <div class="stat"><h3>24/7</h3><p>Support</p></div>
+                </div>
+            </div>
+            <div class="hero-img">
+                <div class="placeholder-icon">
+                    <i class="fas fa-chalkboard-user" style="font-size: 180px; color:#2e7d3280;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Premium Services</h2>
+            <p class="section-sub">We deliver top-notch false ceiling & PVC panel solutions for homes, offices & commercial spaces.</p>
+            <div class="cards-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-border-all"></i></div>
+                    <h3>Gypsum False Ceiling</h3>
+                    <p>Beautiful gypsum boards with lighting grooves, POP designs, and fire-resistant materials.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-water"></i></div>
+                    <h3>PVC Ceiling Panels</h3>
+                    <p>100% waterproof, termite-proof, easy to clean PVC panels – best for kitchen, bathroom & balcony.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Lighting & POP Design</h3>
+                    <p>Customized cove lights, LED strip integration, and artistic POP cornices to elevate your space.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-home"></i></div>
+                    <h3>Wooden & Metal Ceiling</h3>
+                    <p>Luxury wooden planks & metal grid ceiling for modern offices and showrooms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Recent Works</h2>
+            <p class="section-sub">High quality false ceiling & PVC panel installation – real projects by our team</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="img-place"><i class="fas fa-building" style="font-size: 60px;"></i></div>
+                    <p>✨ Modern Office PVC Grid</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="img-place"><i class="fas fa-chandelier" style="font-size: 60px;"></i></div>
+                    <p>🌟 Gypsum with LED Cove</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="img-place"><i class="fas fa-bath" style="font-size: 60px;"></i></div>
+                    <p>💧 Waterproof PVC - Bathroom</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="img-place"><i class="fas fa-store" style="font-size: 60px;"></i></div>
+                    <p>🏬 Commercial Showroom Ceiling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Shri Interiors?</h2>
+            <p class="section-sub">We take pride in offering unmatched quality, skilled labor and timely delivery.</p>
+            <div class="features-flex">
+                <div class="feature"><i class="fas fa-tools"></i> <div><h3>Expert Installation</h3><p>10+ years skilled team, precision cutting & fitting.</p></div></div>
+                <div class="feature"><i class="fas fa-hand-holding-usd"></i> <div><h3>Best Price Guarantee</h3><p>Transparent pricing, no hidden charges.</p></div></div>
+                <div class="feature"><i class="fas fa-clock"></i> <div><h3>On-Time Delivery</h3><p>We respect your timeline, fast project completion.</p></div></div>
+                <div class="feature"><i class="fas fa-award"></i> <div><h3>Quality Materials</h3><p>Top brands like Saint-Gobain, Birla, Alstone.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with your details -->
+    <section id="contact" class="contact">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h3>Let's Discuss Your Ceiling Project</h3>
+                <p>Call now or book a free site visit. Our expert will guide you with design & material selection.</p>
+                <div class="contact-detail"><i class="fas fa-phone-alt"></i> <span><strong>+91 90052 96439</strong></span></div>
+                <div class="contact-detail"><i class="fas fa-envelope"></i> <span>zyanimo12@gmail.com</span></div>
+                <div class="contact-detail"><i class="fas fa-map-marker-alt"></i> <span><strong>Kolhui Bazar</strong>, Uttar Pradesh - India</span></div>
+                <div class="social-icons" style="margin-top: 30px;">
+                    <a href="https://wa.me/919005296439" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3 style="margin-bottom: 15px;">Get Free Installation Estimate</h3>
+                <form id="quoteForm">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="tel" placeholder="Mobile Number" required>
+                    <input type="text" placeholder="City / Area" value="Kolhui Bazar">
+                    <select style="width:100%; padding: 14px 18px; border-radius:50px; margin:12px 0; font-family:inherit;">
+                        <option>Select Service: False Ceiling</option>
+                        <option>PVC Panel Installation</option>
+                        <option>Both False Ceiling + PVC</option>
+                    </select>
+                    <textarea rows="2" placeholder="Brief about room size / preferences..."></textarea>
+                    <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Request Callback</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 Shri False Ceiling & PVC Panels | Kolhui Bazar | All Rights Reserved</p>
+        <div class="social-icons" style="margin-top: 16px;">
+            <a href="https://wa.me/919005296439" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p style="margin-top: 18px; font-size: 0.8rem;">🌟 Premium quality installation with warranty – Serving happy homes since 2015 | <i class="fas fa-map-marker-alt"></i> Kolhui Bazar</p>
+    </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919005296439?text=Namaste!%20I%20need%20a%20quote%20for%20False%20Ceiling%20/%20PVC%20Panel%20installation" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i> Chat on WhatsApp
+</a>
+
+<script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('show');
+    });
+
+    // Active link highlight on scroll
+    const sections = document.querySelectorAll('section');
+    const navItems = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 100;
+            if (scrollY >= sectionTop) {
+                current = section.getAttribute('id');
+            }
+        });
+        navItems.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${current}`) {
+                link.classList.add('active');
+            }
+        });
+    });
+
+    // form submission alert
+    const form = document.getElementById('quoteForm');
+    if(form) {
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('धन्यवाद! हम जल्द ही आपसे '+document.querySelector('input[type="tel"]').value+' पर संपर्क करेंगे। आपके इंटीरियर का सपना हम पूरा करेंगे।');
+            form.reset();
+        });
+    }
+</script>
+</body>
+</html>
